@@ -1,0 +1,2 @@
+# urls.py
+urlpatterns = []
